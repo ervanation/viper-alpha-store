@@ -651,17 +651,22 @@
                 return `
                     <article class="bg-white rounded-2xl border border-slate-200 hover:border-vas-sky shadow-sm hover:shadow-lg transition-all p-5 flex flex-col justify-between">
                         <div>
-                            <div class="flex items-center justify-between gap-2 mb-3">
-                                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-100 text-vas-navy">
-                                    ${p.category}
-                                </span>
-                                <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-vas-red text-white">
-                                    -15%
-                                </span>
-                            <div class="w-full h-44 my-3 rounded-xl bg-slate-50 border border-slate-100 overflow-hidden flex items-center justify-center">
-                            <img src="${p.image || ''}" alt="${p.name}" class="w-full h-full object-contain p-2" onerror="this.parentElement.style.display='none'">
-                            </div>
-                            <p class="text-xs font-mono text-slate-400">${p.code}</p>
+                                <div>
+        <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-100 text-vas-navy">
+                ${p.category}
+            </span>
+            <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-vas-red text-white">
+                -15%
+            </span>
+        </div>
+
+        <div class="w-full h-44 my-3 rounded-xl bg-slate-50 border border-slate-100 overflow-hidden flex items-center justify-center">
+            <img src="${p.image || ''}" alt="${p.name}" class="w-full h-full object-contain p-2" onerror="this.parentElement.style.display='none'">
+        </div>
+
+        <p class="text-xs font-mono text-slate-400">${p.code}</p>
+
                             <h3 class="font-bold text-vas-navy text-base mt-1 leading-snug">${p.name}</h3>
                             <p class="text-xs text-slate-500 mt-2 line-clamp-2">${p.desc}</p>
                             <div class="flex flex-wrap gap-1.5 mt-3">
