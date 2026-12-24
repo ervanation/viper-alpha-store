@@ -36,7 +36,6 @@
         }
     </script>
     <style>
-        /* Custom scrollbar untuk tampilan yang lebih rapi */
         ::-webkit-scrollbar {
             width: 8px;
             height: 8px;
@@ -58,7 +57,6 @@
             -ms-overflow-style: none;
             scrollbar-width: none;
         }
-        /* Animasi lembut untuk toast notification */
         @keyframes slideUpFade {
             0% { opacity: 0; transform: translateY(16px); }
             100% { opacity: 1; transform: translateY(0); }
@@ -80,7 +78,7 @@
             <div class="flex items-center gap-4 text-slate-300 shrink-0">
                 <span class="flex items-center gap-1.5">
                     <i data-lucide="shield-check" class="w-3.5 h-3.5 text-vas-sky"></i>
-                    100% Original YGP
+                    100% Original YGP • Diskon 15% Semua Item
                 </span>
                 <span class="hidden sm:inline text-slate-600">|</span>
                 <span class="flex items-center gap-1.5">
@@ -96,32 +94,22 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-24 sm:h-28 gap-4">
                 
-                <!-- Brand Logo (Enlarged SVG Replica of VAS.jpg) -->
+                <!-- Brand Logo -->
                 <a href="#beranda" class="flex items-center gap-3.5 sm:gap-4 shrink-0 group focus:outline-none">
                     <div class="w-16 h-16 md:w-20 md:h-20 shrink-0 transition-transform duration-300 group-hover:scale-105">
-                        <!-- Custom SVG Emblem replicating VAS.jpg -->
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-md">
                             <defs>
-                                <!-- Path untuk teks melengkung atas "Viper Alpha" -->
                                 <path id="vasTopArc" d="M 28,100 A 72,72 0 1,1 172,100" fill="none" />
-                                <!-- Path untuk teks melengkung bawah "sejahtera" -->
                                 <path id="vasBottomArc" d="M 20,100 A 80,80 0 0,0 180,100" fill="none" />
                             </defs>
-                            <!-- Latar putih luar -->
                             <circle cx="100" cy="100" r="98" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
-                            <!-- Cincin Kuning Emas -->
                             <circle cx="100" cy="100" r="60" fill="#FACC15" />
-                            <!-- Lingkaran Dalam Biru Langit -->
                             <circle cx="100" cy="100" r="51" fill="#5BB6DE" />
-                            <!-- Huruf A Hitam (Di belakang V) -->
                             <path d="M 100 50 L 66 144 L 81 144 L 89 121 L 111 121 L 119 144 L 134 144 Z M 93 109 L 100 84 L 107 109 Z" fill="#0B0F19" />
-                            <!-- Huruf V Merah (Saling tumpang tindih di depan A) -->
                             <path d="M 60 66 L 75 66 L 100 132 L 125 66 L 140 66 L 107 151 L 93 151 Z" fill="#DC2626" />
-                            <!-- Teks Melengkung Atas: Viper Alpha -->
                             <text font-family="Inter, sans-serif" font-weight="900" font-size="22" font-style="italic" fill="#0B0F19" letter-spacing="1.5">
                                 <textPath href="#vasTopArc" startOffset="50%" text-anchor="middle">Viper Alpha</textPath>
                             </text>
-                            <!-- Teks Melengkung Bawah: sejahtera -->
                             <text font-family="Inter, sans-serif" font-weight="900" font-size="21" font-style="italic" fill="#0B0F19" letter-spacing="2">
                                 <textPath href="#vasBottomArc" startOffset="50%" text-anchor="middle">sejahtera</textPath>
                             </text>
@@ -162,7 +150,6 @@
                         <a href="#kontak" class="hover:text-vas-red transition-colors">Kontak</a>
                     </nav>
 
-                    <!-- Cart Trigger -->
                     <button 
                         onclick="toggleCart()"
                         class="relative flex items-center gap-2 bg-vas-navy hover:bg-vas-navyLight text-white px-4 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95"
@@ -173,7 +160,6 @@
                         <span id="cartBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-extrabold bg-vas-red text-white rounded-full">0</span>
                     </button>
 
-                    <!-- Mobile Menu Toggle -->
                     <button 
                         onclick="toggleMobileMenu()"
                         class="xl:hidden p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-vas-navy transition-colors"
@@ -214,30 +200,26 @@
         </div>
     </header>
 
-    <!-- Full-Width Hero Banner (Matching Contoh Web.png) -->
+    <!-- Full-Width Hero Banner -->
     <section id="beranda" class="relative w-full overflow-hidden bg-gradient-to-r from-[#020617] via-[#070B19] to-[#9CA3AF]">
-        <!-- Subtle Studio Lighting Gradient Overlay -->
         <div class="absolute inset-0 bg-[radial-gradient(circle_at_78%_48%,rgba(229,231,235,0.55)_0%,rgba(156,163,175,0.2)_35%,rgba(2,6,23,0.98)_75%)] pointer-events-none"></div>
-
-        <!-- Optional Local Image Background (Jika file 'Contoh Web.png' tersedia satu folder) -->
         <img 
             src="Contoh Web.png" 
             alt="Banner Yamaha Genuine Parts Viper Alpha Sejahtera"
             onerror="this.style.display='none'"
             class="absolute inset-0 w-full h-full object-cover object-right opacity-95 pointer-events-none"
         >
-
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 items-center min-h-[340px] sm:min-h-[420px] lg:min-h-[460px] py-10 sm:py-14 gap-8">
-                
-                <!-- Left Copy (Headline & Pill Button Matching Contoh Web.png) -->
                 <div class="lg:col-span-6 text-left">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-vas-red text-white text-xs font-extrabold uppercase tracking-wider mb-4 shadow">
+                        Promo Spesial • Diskon 15% Semua Part
+                    </span>
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.08] tracking-tight drop-shadow-md">
                         <span class="block">T<span class="text-[#FACC15]">e</span>mukan</span>
                         <span class="block">Parts &amp; Accessories</span>
                         <span class="block">Motormu</span>
                     </h1>
-
                     <div class="mt-8 sm:mt-10 flex flex-wrap items-center gap-4">
                         <a 
                             href="#katalog" 
@@ -254,34 +236,27 @@
                         </button>
                     </div>
                 </div>
-
-                <!-- Right Studio Visual Space (Fallback Stylized Blue Scooter SVG if image missing) -->
                 <div class="lg:col-span-6 flex justify-center lg:justify-end items-end relative">
                     <div class="w-full max-w-md lg:max-w-lg opacity-95 drop-shadow-[0_25px_35px_rgba(0,0,0,0.45)] pointer-events-none select-none">
-                        <!-- Stylized Studio Floor Shadow -->
                         <div class="hidden sm:block absolute bottom-2 right-6 w-72 h-6 bg-black/35 blur-md rounded-full"></div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
     <!-- Main Catalog & Filter Section -->
     <main id="katalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        
-        <!-- Section Header -->
         <div id="kategori" class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div>
                 <div class="flex items-center gap-2 text-vas-red font-bold text-xs uppercase tracking-widest mb-1">
                     <span class="w-6 h-0.5 bg-vas-red inline-block"></span>
-                    Katalog Resmi
+                    Katalog Resmi • Diskon 15%
                 </div>
                 <h2 class="text-2xl sm:text-3xl font-black text-vas-navy">Suku Cadang & Aksesoris Yamaha</h2>
                 <p class="text-sm text-slate-500 mt-1">Menampilkan <span id="productCount" class="font-bold text-vas-navy">0</span> produk siap kirim dari Villa Pertiwi, Depok.</p>
             </div>
 
-            <!-- Motor Model Dropdown Filter -->
             <div class="flex items-center gap-3">
                 <label for="motorFilter" class="text-xs font-bold text-slate-500 uppercase tracking-wider shrink-0">Model Motor:</label>
                 <div class="relative w-full sm:w-56">
@@ -306,12 +281,8 @@
             </div>
         </div>
 
-        <!-- Category Quick Filter Pills -->
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6" id="categoryButtons">
-            <!-- Buttons injected by JS -->
-        </div>
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6" id="categoryButtons"></div>
 
-        <!-- Active Filter Reset Hint -->
         <div id="activeFilterBar" class="hidden items-center justify-between bg-sky-50 border border-sky-200 rounded-xl px-4 py-2.5 mb-6 text-sm text-sky-900">
             <div class="flex items-center gap-2 flex-wrap">
                 <i data-lucide="filter" class="w-4 h-4 text-vas-sky"></i>
@@ -320,12 +291,8 @@
             <button onclick="resetAllFilters()" class="text-xs font-bold text-vas-red hover:underline">Reset Semua Filter</button>
         </div>
 
-        <!-- Product Grid -->
-        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            <!-- Cards injected dynamically by JS -->
-        </div>
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
 
-        <!-- Empty State -->
         <div id="emptyState" class="hidden text-center py-20 bg-white rounded-2xl border border-dashed border-slate-300">
             <div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mx-auto mb-4 text-slate-400">
                 <i data-lucide="package-search" class="w-8 h-8"></i>
@@ -338,7 +305,7 @@
         </div>
     </main>
 
-    <!-- About / Reseller Info Section -->
+    <!-- About Section -->
     <section id="tentang" class="bg-white border-t border-slate-200 py-14 sm:py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
@@ -354,19 +321,19 @@
                         <strong>Viper Alpha Sejahtera</strong> adalah agen reseller resmi yang fokus menyediakan <strong>Yamaha Genuine Parts (YGP)</strong>, oli <strong>Yamalube</strong>, serta aksesoris resmi untuk berbagai lini sepeda motor Yamaha.
                     </p>
                     <p class="mt-3 text-slate-600 leading-relaxed text-sm sm:text-base">
-                        Berlokasi strategis di Jl. Raya Bogor, Cilodong, Depok, kami berkomitmen memberikan produk asli dengan kode part terverifikasi, pelayanan ramah, dan proses pemesanan mudah langsung terhubung ke WhatsApp admin kami.
+                        Nikmati <strong>potongan harga 15%</strong> untuk seluruh katalog produk asli dengan kode part terverifikasi, pelayanan ramah, dan pemesanan langsung ke WhatsApp admin.
                     </p>
                 </div>
                 <div class="grid grid-cols-2 gap-4">
                     <div class="p-6 rounded-2xl bg-vas-bg border border-slate-200">
-                        <p class="text-3xl font-black text-vas-red">100%</p>
-                        <p class="text-sm font-bold text-vas-navy mt-1">Original YGP</p>
-                        <p class="text-xs text-slate-500 mt-1">Bebas barang KW / imitasi</p>
+                        <p class="text-3xl font-black text-vas-red">15%</p>
+                        <p class="text-sm font-bold text-vas-navy mt-1">Diskon Semua Part</p>
+                        <p class="text-xs text-slate-500 mt-1">Otomatis berlaku di katalog &amp; keranjang</p>
                     </div>
                     <div class="p-6 rounded-2xl bg-vas-bg border border-slate-200">
-                        <p class="text-3xl font-black text-vas-navy">12+</p>
-                        <p class="text-sm font-bold text-vas-navy mt-1">Kategori Utama</p>
-                        <p class="text-xs text-slate-500 mt-1">Oli, CVT, Rem, Busi & lainnya</p>
+                        <p class="text-3xl font-black text-vas-navy">100%</p>
+                        <p class="text-sm font-bold text-vas-navy mt-1">Original YGP</p>
+                        <p class="text-xs text-slate-500 mt-1">Bebas barang KW / imitasi</p>
                     </div>
                     <div class="p-6 rounded-2xl bg-vas-bg border border-slate-200">
                         <p class="text-3xl font-black text-sky-600">Instant</p>
@@ -376,7 +343,7 @@
                     <div class="p-6 rounded-2xl bg-vas-bg border border-slate-200">
                         <p class="text-3xl font-black text-amber-500">Fast</p>
                         <p class="text-sm font-bold text-vas-navy mt-1">Respon WhatsApp</p>
-                        <p class="text-xs text-slate-500 mt-1">Cek stok & kode part cepat</p>
+                        <p class="text-xs text-slate-500 mt-1">Cek stok &amp; kode part cepat</p>
                     </div>
                 </div>
             </div>
@@ -387,7 +354,6 @@
     <footer id="kontak" class="bg-vas-navy text-slate-300 border-t-4 border-vas-red">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-                <!-- Brand Column -->
                 <div class="lg:col-span-5">
                     <div class="flex items-center gap-4 mb-5">
                         <div class="w-20 h-20 shrink-0 bg-white rounded-full p-1 shadow-lg">
@@ -419,7 +385,6 @@
                     </p>
                 </div>
 
-                <!-- Location Column -->
                 <div class="lg:col-span-4">
                     <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
                         <i data-lucide="map-pin" class="w-4 h-4 text-vas-yellow"></i>
@@ -437,7 +402,6 @@
                     </p>
                 </div>
 
-                <!-- Contact Column -->
                 <div class="lg:col-span-3">
                     <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
                         <i data-lucide="phone-call" class="w-4 h-4 text-vas-sky"></i>
@@ -472,8 +436,8 @@
     </footer>
 
     <!-- Product Detail Modal -->
-    <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
-        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 animate-in zoom-in-95 duration-200" onclick="event.stopPropagation()">
+    <div id="productModal" onclick="closeModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200" onclick="event.stopPropagation()">
             <div id="modalContent"></div>
         </div>
     </div>
@@ -481,13 +445,12 @@
     <!-- Slide-over Shopping Cart Drawer -->
     <div id="cartOverlay" onclick="toggleCart()" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm transition-opacity"></div>
     <aside id="cartDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col">
-        <!-- Drawer Header -->
         <div class="flex items-center justify-between px-5 py-4 bg-vas-navy text-white">
             <div class="flex items-center gap-2.5">
                 <i data-lucide="shopping-cart" class="w-5 h-5 text-vas-yellow"></i>
                 <div>
                     <h3 class="font-bold text-base leading-none">Keranjang Belanja</h3>
-                    <p class="text-[11px] text-slate-300 mt-1">Viper Alpha Sejahtera</p>
+                    <p class="text-[11px] text-slate-300 mt-1">Viper Alpha Sejahtera • Diskon 15%</p>
                 </div>
             </div>
             <button onclick="toggleCart()" class="p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" aria-label="Tutup Keranjang">
@@ -495,14 +458,9 @@
             </button>
         </div>
 
-        <!-- Drawer Scrollable Body -->
         <div class="flex-1 overflow-y-auto p-5 space-y-5">
-            <!-- Cart Items List -->
-            <div id="cartItemsContainer" class="space-y-3">
-                <!-- Populated by JS -->
-            </div>
+            <div id="cartItemsContainer" class="space-y-3"></div>
 
-            <!-- Checkout Form (Shown when cart is not empty) -->
             <div id="checkoutFormContainer" class="hidden pt-4 border-t border-slate-200">
                 <h4 class="font-bold text-vas-navy text-sm mb-3 flex items-center gap-2">
                     <i data-lucide="clipboard-list" class="w-4 h-4 text-vas-red"></i>
@@ -518,693 +476,395 @@
                         <input type="tel" id="custPhone" required placeholder="0812xxxxxxxx" class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-600 mb-1">Tipe Motor Yamaha *</label>
-                        <input type="text" id="custMotor" required placeholder="Contoh: NMAX 155 Connected 2023" class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-semibold text-slate-600 mb-1">Metode Pengiriman *</label>
-                        <select id="custShipping" class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none">
+                        <label class="block text-xs font-semibold text-slate-600 mb-1">Metode Pengambilan *</label>
+                        <select id="deliveryMethod" class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none bg-white">
                             <option value="Ambil di Toko (Villa Pertiwi, Depok)">Ambil di Toko (Villa Pertiwi, Depok)</option>
-                            <option value="Kurir Instan (GoSend / GrabExpress)">Kurir Instan (GoSend / GrabExpress)</option>
-                            <option value="Ekspedisi (JNE / J&T / SiCepat)">Ekspedisi (JNE / J&T / SiCepat)</option>
+                            <option value="Kurir Instan / Ekspedisi">Kurir Instan / Ekspedisi</option>
                         </select>
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-600 mb-1">Alamat Lengkap Pengiriman *</label>
-                        <textarea id="custAddress" rows="2" required placeholder="Nama jalan, nomor rumah, kelurahan, kecamatan, kota" class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none resize-none"></textarea>
+                        <label class="block text-xs font-semibold text-slate-600 mb-1">Alamat / Catatan</label>
+                        <textarea id="custNotes" rows="2" placeholder="Tipe motor, tahun, atau alamat kirim..." class="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:border-vas-sky focus:ring-2 focus:ring-vas-sky/20 focus:outline-none"></textarea>
                     </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-sm shadow-md transition-colors flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        Checkout via WhatsApp
+                    </button>
                 </form>
             </div>
         </div>
 
-        <!-- Drawer Footer -->
-        <div id="cartFooter" class="hidden border-t border-slate-200 bg-slate-50 p-5 space-y-3">
-            <div class="flex justify-between items-center">
-                <span class="text-sm font-medium text-slate-600">Subtotal (<span id="cartTotalItems">0</span> item)</span>
-                <span id="cartSubtotal" class="text-xl font-black text-vas-navy">Rp 0</span>
+        <div id="cartFooter" class="border-t border-slate-200 p-5 bg-slate-50 space-y-1.5">
+            <div class="flex items-center justify-between text-xs text-slate-500">
+                <span>Harga Normal</span>
+                <span id="cartOriginalTotal" class="line-through">Rp 0</span>
             </div>
-            <p class="text-[11px] text-slate-500">Ongkos kirim (jika menggunakan kurir/ekspedisi) akan dikonfirmasi admin melalui WhatsApp.</p>
-            <button 
-                type="submit"
-                form="checkoutForm"
-                class="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-sm shadow-lg shadow-green-600/20 transition-all active:scale-95"
-            >
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
-                Pesan via WhatsApp
-            </button>
+            <div class="flex items-center justify-between text-xs font-semibold text-vas-red">
+                <span>Hemat Diskon (15%)</span>
+                <span id="cartDiscountTotal">-Rp 0</span>
+            </div>
+            <div class="flex items-center justify-between text-base font-black text-vas-navy pt-1">
+                <span>Total Bayar</span>
+                <span id="cartTotal">Rp 0</span>
+            </div>
         </div>
     </aside>
 
-    <!-- Toast Notification Container -->
-    <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+    <!-- Toast Container -->
+    <div id="toastContainer" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 pointer-events-none"></div>
 
-    <!-- JavaScript Application Logic -->
     <script>
-        // ==========================================
-        // 1. DATA KATALOG PRODUK YAMAHA GENUINE PARTS
-        // ==========================================
+        const DISCOUNT_RATE = 0.15;
+
         const PRODUCTS = [
-            {
-              id: 1,
-              code: "90793-AJ461",
-              name: "Body Halus & Kasar Fullset",
-              category: "Accessories",
-              models: ["Mio Sporty"],
-              originalPrice: 1499550, // Harga lama (akan dicoret)
-              price: 1250500,         // Harga jual / diskon
-              stock: 5,
-              icon: "droplets",
-              accent: "from-sky-500 to-blue-700",
-              specs: "Cocok Untuk Mio Sporty Non Footstep",
-              description: "Original 100%, Fitting Presisi."
-            },
-            {
-                id: 3,
-                code: "90793-AJ802",
-                name: "Oli Gardan / Gear Oil Yamalube 140ml",
-                category: "Oli & Pelumas",
-                models: ["NMAX", "Aerox 155", "Lexi", "XMAX 250", "Fazzio", "Grand Filano", "Mio M3"],
-                price: 22000,
-                stock: 85,
-                icon: "droplet",
-                accent: "from-amber-400 to-orange-600",
-                specs: "Volume: 140 ml | Formulasi Khusus Transmisi Otomatis Matic",
-                description: "Oli transmisi otomatis Yamaha untuk meredam gesekan antar gigi rasio gardan agar putaran roda belakang halus dan bebas suara dengung."
-            },
-            {
-                id: 4,
-                code: "B65-E7641-00",
-                name: "V-Belt Set Original Yamaha NMAX / Aerox",
-                category: "CVT & Transmisi",
-                models: ["NMAX", "Aerox 155", "Lexi"],
-                price: 165000,
-                stock: 19,
-                icon: "cog",
-                accent: "from-slate-700 to-slate-900",
-                specs: "Material: Karet EPDM & Serat Aramid | Standar Pabrikan YGP",
-                description: "Sabuk penggerak CVT asli Yamaha dengan daya tahan panas dan tarikan tinggi. Direkomendasikan diganti setiap 24.000 km."
-            },
-            {
-                id: 5,
-                code: "2DP-E7632-00",
-                name: "Roller Weight Set (6 Pcs) Original YGP",
-                category: "CVT & Transmisi",
-                models: ["NMAX", "Aerox 155", "Lexi"],
-                price: 75000,
-                stock: 28,
-                icon: "disc",
-                accent: "from-zinc-600 to-neutral-900",
-                specs: "Isi: 6 pcs / 1 set lengkap | Berat: Standar 13 gram",
-                description: "Roller CVT original presisi tinggi untuk menjaga bukaan puli tetap optimal sehingga akselerasi halus dan top speed stabil."
-            },
-            {
-                id: 6,
-                code: "2DP-W0045-00",
-                name: "Kampas Rem Depan (Brake Pad) Original",
-                category: "Rem & Kaki-kaki",
-                models: ["NMAX", "Aerox 155", "Lexi", "XMAX 250"],
-                price: 68000,
-                stock: 34,
-                icon: "shield",
-                accent: "from-red-500 to-red-800",
-                specs: "Posisi: Cakram Depan | Material: Non-Asbestos Ramah Piringan",
-                description: "Kampas rem cakram depan asli Yamaha dengan daya cengkeram pakem baik kondisi kering maupun basah tanpa merusak piringan cakram."
-            },
-            {
-                id: 7,
-                code: "54P-F5805-00",
-                name: "Kampas Rem Belakang (Brake Shoe) Tromol",
-                category: "Rem & Kaki-kaki",
-                models: ["Mio M3", "Fazzio", "Grand Filano", "Aerox 155"],
-                price: 55000,
-                stock: 25,
-                icon: "shield-alert",
-                accent: "from-rose-500 to-red-700",
-                specs: "Posisi: Roda Belakang (Tromol) | Termasuk Per Kampas",
-                description: "Sepatu rem belakang original Yamaha yang empuk, awet, dan tidak menimbulkan bunyi berdecit saat pengereman."
-            },
-            {
-                id: 8,
-                code: "B6H-E4450-00",
-                name: "Filter Udara (Element Air Cleaner) YGP",
-                category: "Filter & Busi",
-                models: ["NMAX", "Aerox 155", "Lexi"],
-                price: 62000,
-                stock: 31,
-                icon: "wind",
-                accent: "from-cyan-500 to-sky-700",
-                specs: "Tipe: Viscous Paper Element (Oli Khusus Penyaring Debu)",
-                description: "Saringan udara original Yamaha efektif menyaring debu halus untuk menjaga pembakaran ruang mesin tetap bersih dan irit BBM."
-            },
-            {
-                id: 9,
-                code: "94700-00415",
-                name: "Busi NGK CPR8EA-9 Original Yamaha",
-                category: "Filter & Busi",
-                models: ["NMAX", "Aerox 155", "Lexi", "Fazzio", "Grand Filano", "Mio M3"],
-                price: 25000,
-                stock: 110,
-                icon: "zap",
-                accent: "from-yellow-400 to-amber-600",
-                specs: "Tipe: Resistor Spark Plug | Celah Elektroda: 0.9 mm",
-                description: "Busi standar resmi pabrikan Yamaha dengan percikan api stabil, memudahkan starter pagi hari dan mengoptimalkan tenaga mesin."
-            },
-            {
-                id: 10,
-                code: "2PV-H2100-00",
-                name: "Aki Motor GTZ5S / YTZ6V MF Original",
-                category: "Kelistrikan",
-                models: ["NMAX", "Aerox 155", "Fazzio", "Grand Filano", "R15", "Vixion"],
-                price: 265000,
-                stock: 14,
-                icon: "battery-charging",
-                accent: "from-emerald-500 to-teal-700",
-                specs: "Tegangan: 12V | Kapasitas: 5Ah / 6Ah | Maintenance Free (Kering)",
-                description: "Aki kering bebas perawatan asli rekomendasi Yamaha, ideal untuk motor berteknologi Smart Key & Stop-Start System (SSS)."
-            },
-            {
-                id: 11,
-                code: "BK6-H4300-00",
-                name: "Bohlam / Modul Lampu LED Depan YGP",
-                category: "Kelistrikan",
-                models: ["R15", "Vixion", "NMAX", "Aerox 155"],
-                price: 185000,
-                stock: 11,
-                icon: "sun",
-                accent: "from-sky-400 to-blue-600",
-                specs: "Warna: Putih Terang 6000K | Hemat Daya Aki | Plug & Play",
-                description: "Komponen pencahayaan resmi Yamaha dengan fokus sinar tajam dan umur pakai panjang untuk visibilitas berkendara malam hari."
-            },
-            {
-                id: 12,
-                code: "B6H-F83J0-00",
-                name: "Visor / Windshield Tinggi Original Yamaha",
-                category: "Aksesoris Resmi",
-                models: ["NMAX", "XMAX 250", "Lexi"],
-                price: 340000,
-                stock: 9,
-                icon: "layers",
-                accent: "from-indigo-600 to-slate-900",
-                specs: "Material: Polycarbonate Tebal | Warna: Smoke / Clear",
-                description: "Aksesoris resmi Yamaha untuk melindungi pengendara dari terpaan angin saat touring sekaligus menambah tampilan gagah motor."
-            }
+            { id: 1, name: "Yamalube Super Matic Oil 10W-40 (0.8L)", code: "90793-AH412", category: "Oli & Cairan", motors: ["NMAX", "Aerox 155", "Lexi", "Mio M3"], price: 62000, stock: 28, desc: "Oli mesin sintetis resmi Yamaha untuk transmisi otomatis dengan perlindungan aus optimal." },
+            { id: 2, name: "Yamalube Gear Oil Matic (100ml)", code: "90793-AY801", category: "Oli & Cairan", motors: ["NMAX", "Aerox 155", "Lexi", "Fazzio", "Grand Filano", "Mio M3"], price: 24000, stock: 45, desc: "Pelumas gardan original Yamaha untuk mengurangi dengung dan keausan gigi transmisi." },
+            { id: 3, name: "V-Belt Set CVT Original YGP", code: "B65-E7641-00", category: "CVT & Transmisi", motors: ["NMAX", "Aerox 155"], price: 185000, stock: 12, desc: "Sabuk penggerak CVT presisi tinggi untuk penyaluran tenaga halus dan tahan panas." },
+            { id: 4, name: "Roller Set 6 pcs Original YGP", code: "2DP-E7632-00", category: "CVT & Transmisi", motors: ["NMAX", "Aerox 155", "Lexi"], price: 96000, stock: 18, desc: "Set roller standar pabrik menjaga akselerasi dan putaran mesin tetap stabil." },
+            { id: 5, name: "Kampas Rem Depan (Brake Pad) YGP", code: "2DP-F5805-00", category: "Pengereman", motors: ["NMAX", "Aerox 155", "Lexi"], price: 88000, stock: 22, desc: "Kampas cakram depan original dengan daya cengkeram pakem dan minim debu." },
+            { id: 6, name: "Busi NGK Laser / Standard YGP", code: "94702-00421", category: "Kelistrikan & Busi", motors: ["NMAX", "Aerox 155", "Vixion", "R15"], price: 45000, stock: 36, desc: "Busi pengapian asli untuk pembakaran efisien dan starter mudah." },
+            { id: 7, name: "Filter Udara (Air Filter) YGP", code: "2DP-E4451-00", category: "Filter & Saringan", motors: ["NMAX", "Aerox 155"], price: 78000, stock: 15, desc: "Saringan udara asli menjaga aliran udara bersih ke ruang bakar." },
+            { id: 8, name: "Visor / Windshield Smoke Yamaha", code: "B6H-F83J0-00", category: "Aksesoris Resmi", motors: ["NMAX", "XMAX 250"], price: 320000, stock: 7, desc: "Aksesoris visor resmi dengan finishing rapi dan dudukan presisi." }
         ];
 
-        const CATEGORIES = [
-            "Semua",
-            "Oli & Pelumas",
-            "CVT & Transmisi",
-            "Rem & Kaki-kaki",
-            "Filter & Busi",
-            "Kelistrikan",
-            "Aksesoris Resmi"
-        ];
-
-        // ==========================================
-        // 2. STATE MANAGEMENT
-        // ==========================================
-        let selectedCategory = "Semua";
+        const CATEGORIES = ["Semua", ...new Set(PRODUCTS.map(p => p.category))];
+        let activeCategory = "Semua";
         let searchQuery = "";
         let cart = [];
 
-        // Format Rupiah
+        function getDiscountedPrice(originalPrice) {
+            return Math.round(originalPrice * (1 - DISCOUNT_RATE));
+        }
+
         function formatRupiah(amount) {
-            return "Rp " + amount.toLocaleString("id-ID");
+            return new Intl.NumberFormat("id-ID", {
+                style: "currency",
+                currency: "IDR",
+                maximumFractionDigits: 0
+            }).format(amount);
         }
 
-        // Load cart from localStorage if available
-        try {
-            const savedCart = localStorage.getItem("vas_cart");
-            if (savedCart) cart = JSON.parse(savedCart);
-        } catch (e) {
-            cart = [];
-        }
-
-        function saveCart() {
-            try {
-                localStorage.setItem("vas_cart", JSON.stringify(cart));
-            } catch (e) {
-                // Ignore storage errors
-            }
-        }
-
-        // ==========================================
-        // 3. RENDERING FUNCTIONS
-        // ==========================================
-        function renderCategoryButtons() {
+        function renderCategories() {
             const container = document.getElementById("categoryButtons");
             container.innerHTML = CATEGORIES.map(cat => {
-                const isActive = selectedCategory === cat;
+                const active = cat === activeCategory;
                 return `
-                    <button 
+                    <button
                         onclick="selectCategory('${cat}')"
-                        class="shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all border ${
-                            isActive 
-                                ? 'bg-vas-navy text-white border-vas-navy shadow-md' 
-                                : 'bg-white text-slate-600 border-slate-200 hover:border-vas-sky hover:text-vas-navy'
+                        class="px-4 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
+                            active
+                                ? "bg-vas-navy text-white shadow-sm"
+                                : "bg-white text-slate-600 border border-slate-200 hover:border-vas-sky hover:text-vas-navy"
                         }"
-                    >
-                        ${cat}
-                    </button>
+                    >${cat}</button>
                 `;
             }).join("");
         }
 
-        function getFilteredProducts() {
-            const motorModel = document.getElementById("motorFilter").value;
-            const q = searchQuery.trim().toLowerCase();
-
-            return PRODUCTS.filter(product => {
-                const matchCategory = selectedCategory === "Semua" || product.category === selectedCategory;
-                const matchMotor = motorModel === "Semua" || product.models.includes(motorModel);
-                const matchSearch = !q || 
-                    product.name.toLowerCase().includes(q) || 
-                    product.code.toLowerCase().includes(q) ||
-                    product.category.toLowerCase().includes(q) ||
-                    product.models.some(m => m.toLowerCase().includes(q));
-                return matchCategory && matchMotor && matchSearch;
-            });
-        }
-
-        function renderProducts() {
-            const filtered = getFilteredProducts();
-            const grid = document.getElementById("productGrid");
-            const emptyState = document.getElementById("emptyState");
-            const productCount = document.getElementById("productCount");
-            const activeFilterBar = document.getElementById("activeFilterBar");
-            const motorModel = document.getElementById("motorFilter").value;
-
-            productCount.textContent = filtered.length;
-
-            const hasActiveFilter = selectedCategory !== "Semua" || motorModel !== "Semua" || searchQuery.trim() !== "";
-            activeFilterBar.classList.toggle("hidden", !hasActiveFilter);
-            activeFilterBar.classList.toggle("flex", hasActiveFilter);
-
-            if (filtered.length === 0) {
-                grid.innerHTML = "";
-                emptyState.classList.remove("hidden");
-                lucide.createIcons();
-                return;
-            }
-
-            emptyState.classList.add("hidden");
-            grid.innerHTML = filtered.map(p => `
-                <article class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-vas-sky/50 transition-all duration-300 flex flex-col">
-                    <!-- Product Visual Header -->
-                    <div class="relative h-44 bg-gradient-to-br ${p.accent} p-5 flex items-center justify-center overflow-hidden cursor-pointer" onclick="openProductModal(${p.id})">
-                        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:12px_12px]"></div>
-                        <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-vas-yellow text-vas-navy font-black text-[10px] tracking-wider shadow-sm">
-                            <i data-lucide="shield-check" class="w-3 h-3"></i>
-                            ORIGINAL YGP
-                        </span>
-                        <span class="absolute top-3 right-3 px-2 py-0.5 rounded-md bg-black/30 backdrop-blur-sm text-white text-[10px] font-semibold">
-                            Stok: ${p.stock}
-                        </span>
-                        <div class="relative z-10 w-20 h-20 rounded-2xl bg-white/15 backdrop-blur-sm border border-white/25 flex items-center justify-center text-white transition-transform duration-300 group-hover:scale-110">
-                            <i data-lucide="${p.icon}" class="w-10 h-10"></i>
-                        </div>
-                        <span class="absolute bottom-3 left-3 font-mono text-[11px] font-bold text-white/95 bg-black/35 backdrop-blur-sm px-2.5 py-0.5 rounded-md">
-                            ${p.code}
-                        </span>
-                    </div>
-
-                    <!-- Product Body -->
-                    <div class="p-4 flex-1 flex flex-col">
-                        <span class="text-[11px] font-bold text-sky-600 uppercase tracking-wide">${p.category}</span>
-                        <h3 onclick="openProductModal(${p.id})" class="mt-1 font-bold text-vas-navy text-sm sm:text-base leading-snug line-clamp-2 cursor-pointer hover:text-vas-red transition-colors">
-                            ${p.name}
-                        </h3>
-                        
-                        <!-- Compatibility Tags -->
-                        <div class="mt-2.5 flex flex-wrap gap-1">
-                            ${p.models.slice(0, 3).map(m => `
-                                <span class="text-[10px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">${m}</span>
-                            `).join("")}
-                            ${p.models.length > 3 ? `<span class="text-[10px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-500">+${p.models.length - 3}</span>` : ""}
-                        </div>
-
-                        <!-- Price & Actions -->
-                        <div class="mt-auto pt-4">
-                            <div class="flex items-baseline justify-between mb-3">
-                                <span class="text-lg font-black text-vas-red">${formatRupiah(p.price)}</span>
-                                <span class="text-[11px] font-semibold text-emerald-600 flex items-center gap-1">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Tersedia
-                                </span>
-                            </div>
-                            <div class="grid grid-cols-5 gap-2">
-                                <button 
-                                    onclick="addToCart(${p.id})"
-                                    class="col-span-4 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-vas-navy hover:bg-vas-red text-white font-bold text-xs transition-colors active:scale-95"
-                                >
-                                    <i data-lucide="plus" class="w-4 h-4"></i>
-                                    Tambah Keranjang
-                                </button>
-                                <button 
-                                    onclick="openProductModal(${p.id})"
-                                    class="col-span-1 flex items-center justify-center rounded-xl bg-slate-100 hover:bg-slate-200 text-vas-navy transition-colors"
-                                    title="Lihat Detail"
-                                    aria-label="Lihat Detail Produk"
-                                >
-                                    <i data-lucide="eye" class="w-4 h-4"></i>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            `).join("");
-
-            lucide.createIcons();
-        }
-
-        // ==========================================
-        // 4. FILTER & SEARCH HANDLERS
-        // ==========================================
         function selectCategory(cat) {
-            selectedCategory = cat;
-            renderCategoryButtons();
-            renderProducts();
+            activeCategory = cat;
+            renderCategories();
+            applyFilters();
         }
 
         function handleSearch(val) {
-            searchQuery = val;
+            searchQuery = val.trim().toLowerCase();
             document.getElementById("searchInputDesktop").value = val;
             document.getElementById("searchInputMobile").value = val;
-
-            const showClear = val.length > 0;
-            document.getElementById("clearSearchDesktop").classList.toggle("hidden", !showClear);
-            document.getElementById("clearSearchMobile").classList.toggle("hidden", !showClear);
-
-            renderProducts();
+            document.getElementById("clearSearchDesktop").classList.toggle("hidden", !searchQuery);
+            document.getElementById("clearSearchMobile").classList.toggle("hidden", !searchQuery);
+            applyFilters();
         }
 
         function clearSearch() {
             handleSearch("");
         }
 
-        function applyFilters() {
-            renderProducts();
+        function focusPartSearch() {
+            document.getElementById("katalog").scrollIntoView({ behavior: "smooth" });
+            const input = window.innerWidth >= 768
+                ? document.getElementById("searchInputDesktop")
+                : document.getElementById("searchInputMobile");
+            setTimeout(() => input.focus(), 350);
         }
 
         function resetAllFilters() {
-            selectedCategory = "Semua";
+            activeCategory = "Semua";
+            searchQuery = "";
             document.getElementById("motorFilter").value = "Semua";
-            clearSearch();
-            renderCategoryButtons();
-            renderProducts();
+            document.getElementById("searchInputDesktop").value = "";
+            document.getElementById("searchInputMobile").value = "";
+            document.getElementById("clearSearchDesktop").classList.add("hidden");
+            document.getElementById("clearSearchMobile").classList.add("hidden");
+            renderCategories();
+            applyFilters();
         }
 
-        function focusPartSearch() {
-            const desktopInput = document.getElementById("searchInputDesktop");
-            const mobileInput = document.getElementById("searchInputMobile");
-            if (window.innerWidth >= 768) {
-                desktopInput.scrollIntoView({ behavior: "smooth", block: "center" });
-                setTimeout(() => desktopInput.focus(), 300);
-            } else {
-                mobileInput.scrollIntoView({ behavior: "smooth", block: "center" });
-                setTimeout(() => mobileInput.focus(), 300);
+        function applyFilters() {
+            const motor = document.getElementById("motorFilter").value;
+            const filtered = PRODUCTS.filter(p => {
+                const matchCat = activeCategory === "Semua" || p.category === activeCategory;
+                const matchMotor = motor === "Semua" || p.motors.includes(motor);
+                const matchSearch = !searchQuery ||
+                    p.name.toLowerCase().includes(searchQuery) ||
+                    p.code.toLowerCase().includes(searchQuery) ||
+                    p.motors.some(m => m.toLowerCase().includes(searchQuery));
+                return matchCat && matchMotor && matchSearch;
+            });
+
+            document.getElementById("activeFilterBar").classList.toggle(
+                "hidden",
+                activeCategory === "Semua" && motor === "Semua" && !searchQuery
+            );
+            document.getElementById("activeFilterBar").classList.toggle(
+                "flex",
+                !(activeCategory === "Semua" && motor === "Semua" && !searchQuery)
+            );
+
+            renderProducts(filtered);
+        }
+
+        function renderProducts(items) {
+            const grid = document.getElementById("productGrid");
+            const empty = document.getElementById("emptyState");
+            document.getElementById("productCount").textContent = items.length;
+
+            if (!items.length) {
+                grid.innerHTML = "";
+                empty.classList.remove("hidden");
+                return;
             }
-        }
+            empty.classList.add("hidden");
 
-        // ==========================================
-        // 5. PRODUCT DETAIL MODAL
-        // ==========================================
-        function openProductModal(id) {
-            const p = PRODUCTS.find(item => item.id === id);
-            if (!p) return;
-
-            const modal = document.getElementById("productModal");
-            const content = document.getElementById("modalContent");
-
-            content.innerHTML = `
-                <div class="relative">
-                    <button onclick="closeProductModal()" class="absolute top-4 right-4 z-10 p-2 rounded-full bg-black/40 hover:bg-black/60 text-white transition-colors">
-                        <i data-lucide="x" class="w-5 h-5"></i>
-                    </button>
-                    <div class="h-48 sm:h-56 bg-gradient-to-br ${p.accent} flex flex-col items-center justify-center text-white relative p-6">
-                        <span class="px-3 py-1 rounded-full bg-vas-yellow text-vas-navy font-black text-xs mb-3 shadow">
-                            100% ORIGINAL YAMAHA GENUINE PARTS
-                        </span>
-                        <div class="w-20 h-20 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center border border-white/30">
-                            <i data-lucide="${p.icon}" class="w-10 h-10"></i>
-                        </div>
-                        <p class="mt-3 font-mono text-xs bg-black/30 px-3 py-1 rounded-md">Kode Part: <strong>${p.code}</strong></p>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                            <span class="text-xs font-bold text-sky-600 uppercase tracking-wider">${p.category}</span>
-                            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Stok Tersedia: ${p.stock} unit</span>
-                        </div>
-                        <h3 class="text-xl sm:text-2xl font-black text-vas-navy">${p.name}</h3>
-                        <p class="text-2xl font-black text-vas-red mt-2">${formatRupiah(p.price)}</p>
-
-                        <div class="mt-5 space-y-4">
-                            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-                                <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Spesifikasi Teknis</h4>
-                                <p class="text-sm font-semibold text-vas-navy">${p.specs}</p>
+            grid.innerHTML = items.map(p => {
+                const discountedPrice = getDiscountedPrice(p.price);
+                return `
+                    <article class="bg-white rounded-2xl border border-slate-200 hover:border-vas-sky shadow-sm hover:shadow-lg transition-all p-5 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-100 text-vas-navy">
+                                    ${p.category}
+                                </span>
+                                <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-vas-red text-white">
+                                    -15%
+                                </span>
                             </div>
-                            <div>
-                                <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Deskripsi Produk</h4>
-                                <p class="text-sm text-slate-600 leading-relaxed">${p.description}</p>
-                            </div>
-                            <div>
-                                <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Kompatibel Untuk Motor</h4>
-                                <div class="flex flex-wrap gap-1.5">
-                                    ${p.models.map(m => `<span class="px-3 py-1 rounded-lg bg-sky-50 border border-sky-200 text-sky-900 text-xs font-semibold">${m}</span>`).join("")}
-                                </div>
+                            <p class="text-xs font-mono text-slate-400">${p.code}</p>
+                            <h3 class="font-bold text-vas-navy text-base mt-1 leading-snug">${p.name}</h3>
+                            <p class="text-xs text-slate-500 mt-2 line-clamp-2">${p.desc}</p>
+                            <div class="flex flex-wrap gap-1.5 mt-3">
+                                ${p.motors.slice(0, 3).map(m => `<span class="text-[11px] px-2 py-0.5 rounded bg-sky-50 text-sky-700 font-semibold">${m}</span>`).join("")}
                             </div>
                         </div>
 
-                        <div class="mt-6 pt-5 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
-                            <button onclick="addToCart(${p.id}); closeProductModal();" class="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-xl bg-vas-navy hover:bg-vas-red text-white font-bold text-sm transition-colors">
-                                <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                Tambah ke Keranjang
-                            </button>
-                            <button onclick="closeProductModal()" class="px-5 py-3.5 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm hover:bg-slate-100 transition-colors">
-                                Tutup
-                            </button>
+                        <div class="mt-5 pt-4 border-t border-slate-100">
+                            <div class="flex items-baseline gap-2 mb-3">
+                                <span class="text-lg font-black text-vas-red">${formatRupiah(discountedPrice)}</span>
+                                <span class="text-xs font-medium text-slate-400 line-through">${formatRupiah(p.price)}</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <button onclick="openModal(${p.id})" class="flex-1 py-2.5 px-3 rounded-xl border border-slate-300 hover:border-vas-navy text-vas-navy text-xs font-bold transition-colors">
+                                    Detail
+                                </button>
+                                <button onclick="addToCart(${p.id})" class="flex-1 py-2.5 px-3 rounded-xl bg-vas-navy hover:bg-vas-red text-white text-xs font-bold transition-colors">
+                                    + Keranjang
+                                </button>
+                            </div>
                         </div>
-                    </div>
-                </div>
-            `;
-
-            modal.classList.remove("hidden");
-            modal.classList.add("flex");
-            document.body.style.overflow = "hidden";
+                    </article>
+                `;
+            }).join("");
             lucide.createIcons();
         }
 
-        function closeProductModal() {
+        function openModal(id) {
+            const p = PRODUCTS.find(item => item.id === id);
+            if (!p) return;
+            const discountedPrice = getDiscountedPrice(p.price);
+
+            document.getElementById("modalContent").innerHTML = `
+                <div class="p-6 sm:p-8 space-y-5">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-vas-navy">${p.category}</span>
+                                <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-vas-red text-white">Diskon 15%</span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-black text-vas-navy">${p.name}</h3>
+                            <p class="text-xs font-mono text-slate-400 mt-1">Kode YGP: ${p.code} • Stok: ${p.stock}</p>
+                        </div>
+                        <button onclick="closeModal()" class="p-2 rounded-lg hover:bg-slate-100 text-slate-500">
+                            <i data-lucide="x" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+
+                    <p class="text-sm text-slate-600 leading-relaxed">${p.desc}</p>
+
+                    <div class="flex items-baseline gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <span class="text-2xl font-black text-vas-red">${formatRupiah(discountedPrice)}</span>
+                        <span class="text-sm text-slate-400 line-through">${formatRupiah(p.price)}</span>
+                        <span class="text-xs font-bold text-green-700 bg-green-100 px-2 py-0.5 rounded-full">Hemat ${formatRupiah(p.price - discountedPrice)}</span>
+                    </div>
+
+                    <div class="flex justify-end gap-3 pt-2">
+                        <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-700">Tutup</button>
+                        <button onclick="addToCart(${p.id}); closeModal();" class="px-6 py-2.5 rounded-xl bg-vas-navy hover:bg-vas-red text-white text-sm font-bold transition-colors">
+                            Tambah ke Keranjang
+                        </button>
+                    </div>
+                </div>
+            `;
+            const modal = document.getElementById("productModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            lucide.createIcons();
+        }
+
+        function closeModal() {
             const modal = document.getElementById("productModal");
             modal.classList.add("hidden");
             modal.classList.remove("flex");
-            document.body.style.overflow = "";
         }
 
-        // Close modal when clicking backdrop
-        document.getElementById("productModal").addEventListener("click", closeProductModal);
-
-        // ==========================================
-        // 6. SHOPPING CART LOGIC
-        // ==========================================
-        function addToCart(productId) {
-            const product = PRODUCTS.find(p => p.id === productId);
-            if (!product) return;
-
-            const existing = cart.find(item => item.id === productId);
+        function addToCart(id) {
+            const p = PRODUCTS.find(item => item.id === id);
+            if (!p) return;
+            const existing = cart.find(item => item.id === id);
             if (existing) {
-                if (existing.qty < product.stock) {
-                    existing.qty += 1;
-                    showToast(`Jumlah "${product.name}" ditambah.`);
-                } else {
-                    showToast(`Maksimal stok tercapai (${product.stock} unit).`, "warning");
-                    return;
-                }
+                existing.qty += 1;
             } else {
-                cart.push({
-                    id: product.id,
-                    code: product.code,
-                    name: product.name,
-                    price: product.price,
-                    qty: 1
-                });
-                showToast(`"${product.name}" masuk keranjang.`);
+                cart.push({ id: p.id, qty: 1 });
             }
-
-            saveCart();
             updateCartUI();
+            showToast(`${p.name} ditambahkan (Diskon 15%)`);
         }
 
-        function updateCartQty(productId, delta) {
-            const item = cart.find(i => i.id === productId);
-            const product = PRODUCTS.find(p => p.id === productId);
-            if (!item || !product) return;
-
-            const newQty = item.qty + delta;
-            if (newQty <= 0) {
-                removeFromCart(productId);
-                return;
-            }
-            if (newQty > product.stock) {
-                showToast(`Stok tersisa hanya ${product.stock} unit.`, "warning");
-                return;
-            }
-            item.qty = newQty;
-            saveCart();
-            updateCartUI();
-        }
-
-        function removeFromCart(productId) {
-            cart = cart.filter(i => i.id !== productId);
-            saveCart();
+        function changeQty(id, delta) {
+            const idx = cart.findIndex(item => item.id === id);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
             updateCartUI();
         }
 
         function updateCartUI() {
-            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
-            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-
-            document.getElementById("cartBadge").textContent = totalItems;
-            document.getElementById("cartTotalItems").textContent = totalItems;
-            document.getElementById("cartSubtotal").textContent = formatRupiah(subtotal);
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById("cartBadge").textContent = totalQty;
 
             const container = document.getElementById("cartItemsContainer");
-            const formContainer = document.getElementById("checkoutFormContainer");
-            const footer = document.getElementById("cartFooter");
+            const checkoutForm = document.getElementById("checkoutFormContainer");
 
-            if (cart.length === 0) {
-                container.innerHTML = `
-                    <div class="text-center py-12">
-                        <div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mx-auto mb-3 text-slate-400">
-                            <i data-lucide="shopping-basket" class="w-8 h-8"></i>
+            if (!cart.length) {
+                container.innerHTML = `<p class="text-sm text-slate-500 text-center py-10">Keranjang masih kosong.</p>`;
+                checkoutForm.classList.add("hidden");
+                document.getElementById("cartOriginalTotal").textContent = formatRupiah(0);
+                document.getElementById("cartDiscountTotal").textContent = `-Rp 0`;
+                document.getElementById("cartTotal").textContent = formatRupiah(0);
+                return;
+            }
+
+            checkoutForm.classList.remove("hidden");
+
+            let originalSubtotal = 0;
+            let finalSubtotal = 0;
+
+            container.innerHTML = cart.map(item => {
+                const p = PRODUCTS.find(prod => prod.id === item.id);
+                const discountedPrice = getDiscountedPrice(p.price);
+                originalSubtotal += p.price * item.qty;
+                finalSubtotal += discountedPrice * item.qty;
+
+                return `
+                    <div class="p-3.5 rounded-xl border border-slate-200 bg-white space-y-2">
+                        <div class="flex justify-between gap-2">
+                            <div>
+                                <p class="text-sm font-bold text-vas-navy leading-snug">${p.name}</p>
+                                <p class="text-[11px] font-mono text-slate-400">${p.code}</p>
+                            </div>
+                            <span class="text-[11px] font-extrabold text-vas-red bg-red-50 px-2 py-0.5 rounded h-fit">-15%</span>
                         </div>
-                        <p class="font-bold text-vas-navy">Keranjang Masih Kosong</p>
-                        <p class="text-xs text-slate-500 mt-1">Pilih suku cadang resmi Yamaha yang Anda butuhkan.</p>
-                    </div>
-                `;
-                formContainer.classList.add("hidden");
-                footer.classList.add("hidden");
-            } else {
-                container.innerHTML = cart.map(item => `
-                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="w-12 h-12 rounded-lg bg-vas-navy text-vas-yellow flex items-center justify-center shrink-0">
-                            <i data-lucide="package" class="w-6 h-6"></i>
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <p class="font-mono text-[10px] font-bold text-sky-700">${item.code}</p>
-                            <h4 class="text-xs font-bold text-vas-navy leading-snug line-clamp-2">${item.name}</h4>
-                            <p class="text-xs font-extrabold text-vas-red mt-1">${formatRupiah(item.price)}</p>
-                            <div class="flex items-center justify-between mt-2">
-                                <div class="inline-flex items-center rounded-lg border border-slate-300 bg-white overflow-hidden">
-                                    <button onclick="updateCartQty(${item.id}, -1)" class="px-2.5 py-1 hover:bg-slate-100 text-slate-700 font-bold text-xs">−</button>
-                                    <span class="px-2.5 py-1 text-xs font-bold text-vas-navy min-w-[28px] text-center">${item.qty}</span>
-                                    <button onclick="updateCartQty(${item.id}, 1)" class="px-2.5 py-1 hover:bg-slate-100 text-slate-700 font-bold text-xs">+</button>
-                                </div>
-                                <button onclick="removeFromCart(${item.id})" class="p-1.5 text-slate-400 hover:text-vas-red transition-colors" title="Hapus Item">
-                                    <i data-lucide="trash-2" class="w-4 h-4"></i>
-                                </button>
+                        <div class="flex items-center justify-between pt-1">
+                            <div class="flex items-baseline gap-1.5">
+                                <span class="text-sm font-black text-vas-red">${formatRupiah(discountedPrice * item.qty)}</span>
+                                <span class="text-xs text-slate-400 line-through">${formatRupiah(p.price * item.qty)}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button onclick="changeQty(${p.id}, -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-sm">-</button>
+                                <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+                                <button onclick="changeQty(${p.id}, 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-sm">+</button>
                             </div>
                         </div>
                     </div>
-                `).join("");
-                formContainer.classList.remove("hidden");
-                footer.classList.remove("hidden");
-            }
+                `;
+            }).join("");
 
-            lucide.createIcons();
+            document.getElementById("cartOriginalTotal").textContent = formatRupiah(originalSubtotal);
+            document.getElementById("cartDiscountTotal").textContent = `-${formatRupiah(originalSubtotal - finalSubtotal)}`;
+            document.getElementById("cartTotal").textContent = formatRupiah(finalSubtotal);
         }
 
         function toggleCart() {
-            const drawer = document.getElementById("cartDrawer");
             const overlay = document.getElementById("cartOverlay");
+            const drawer = document.getElementById("cartDrawer");
             const isClosed = drawer.classList.contains("translate-x-full");
-
-            if (isClosed) {
-                drawer.classList.remove("translate-x-full");
-                overlay.classList.remove("hidden");
-                document.body.style.overflow = "hidden";
-            } else {
-                drawer.classList.add("translate-x-full");
-                overlay.classList.add("hidden");
-                document.body.style.overflow = "";
-            }
+            overlay.classList.toggle("hidden", !isClosed);
+            drawer.classList.toggle("translate-x-full", !isClosed);
         }
 
         function toggleMobileMenu() {
-            const menu = document.getElementById("mobileMenu");
-            menu.classList.toggle("hidden");
+            document.getElementById("mobileMenu").classList.toggle("hidden");
         }
 
-        // ==========================================
-        // 7. WHATSAPP CHECKOUT
-        // ==========================================
-        function submitWhatsAppOrder(event) {
-            event.preventDefault();
-            if (cart.length === 0) return;
+        function submitWhatsAppOrder(e) {
+            e.preventDefault();
+            if (!cart.length) return;
 
             const name = document.getElementById("custName").value.trim();
             const phone = document.getElementById("custPhone").value.trim();
-            const motor = document.getElementById("custMotor").value.trim();
-            const shipping = document.getElementById("custShipping").value;
-            const address = document.getElementById("custAddress").value.trim();
+            const method = document.getElementById("deliveryMethod").value;
+            const notes = document.getElementById("custNotes").value.trim();
 
-            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let originalTotal = 0;
+            let discountedTotal = 0;
 
-            let message = `Halo Admin *Viper Alpha Sejahtera*!%0ASaya ingin memesan suku cadang Yamaha Genuine Parts berikut:%0A%0A`;
-            message += `*DAFTAR PESANAN:*%0A`;
-            cart.forEach((item, index) => {
-                message += `${index + 1}. ${item.name} (${item.code})%0A   ${item.qty} x ${formatRupiah(item.price)} = ${formatRupiah(item.price * item.qty)}%0A`;
+            const lines = cart.map(item => {
+                const p = PRODUCTS.find(prod => prod.id === item.id);
+                const disc = getDiscountedPrice(p.price);
+                originalTotal += p.price * item.qty;
+                discountedTotal += disc * item.qty;
+                return `- ${p.name} (${p.code}) x${item.qty}: ~${formatRupiah(p.price * item.qty)}~ *${formatRupiah(disc * item.qty)}* (-15%)`;
             });
-            message += `%0A*Subtotal:* ${formatRupiah(subtotal)}%0A%0A`;
-            message += `*DATA PEMESAN:*%0A`;
-            message += `• Nama: ${encodeURIComponent(name)}%0A`;
-            message += `• No. WA: ${encodeURIComponent(phone)}%0A`;
-            message += `• Tipe Motor: ${encodeURIComponent(motor)}%0A`;
-            message += `• Pengiriman: ${encodeURIComponent(shipping)}%0A`;
-            message += `• Alamat: ${encodeURIComponent(address)}%0A%0A`;
-            message += `Mohon informasi ketersediaan stok & total akhir. Terima kasih!`;
 
-            const waNumber = "6281234567890";
-            const waUrl = `https://wa.me/${waNumber}?text=${message}`;
+            const message = [
+                "Halo Viper Alpha Sejahtera, saya ingin pesan:",
+                ...lines,
+                "",
+                `Harga Normal: ~${formatRupiah(originalTotal)}~`,
+                `Diskon 15%: -${formatRupiah(originalTotal - discountedTotal)}`,
+                `Total Bayar: *${formatRupiah(discountedTotal)}*`,
+                `Nama: ${name}`,
+                `No. HP: ${phone}`,
+                `Pengambilan: ${method}`,
+                notes ? `Catatan: ${notes}` : ""
+            ].filter(Boolean).join("\n");
 
-            showToast("Mengarahkan ke WhatsApp Admin...");
-            window.open(waUrl, "_blank", "noopener,noreferrer");
+            const url = `https://wa.me/6281234567890?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank", "noopener");
         }
 
-        // ==========================================
-        // 8. TOAST NOTIFICATION
-        // ==========================================
-        function showToast(text, type = "success") {
+        function showToast(text) {
             const container = document.getElementById("toastContainer");
-            const toast = document.createElement("div");
-            const colorClass = type === "warning" 
-                ? "bg-amber-500 text-vas-navy" 
-                : "bg-vas-navy text-white border border-white/10";
-
-            toast.className = `toast-enter pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-semibold ${colorClass}`;
-            toast.innerHTML = `
-                <i data-lucide="${type === 'warning' ? 'alert-triangle' : 'check-circle-2'}" class="w-4 h-4 ${type === 'warning' ? 'text-vas-navy' : 'text-vas-yellow'} shrink-0"></i>
-                <span>${text}</span>
-            `;
-            container.appendChild(toast);
-            lucide.createIcons();
-
-            setTimeout(() => {
-                toast.style.opacity = "0";
-                toast.style.transform = "translateY(8px)";
-                toast.style.transition = "all 0.25s ease";
-                setTimeout(() => toast.remove(), 250);
-            }, 2800);
+            const el = document.createElement("div");
+            el.className = "toast-enter bg-vas-navy text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg border border-white/10";
+            el.textContent = text;
+            container.appendChild(el);
+            setTimeout(() => el.remove(), 2500);
         }
 
-        // ==========================================
-        // 9. INITIALIZATION
-        // ==========================================
-        window.addEventListener("DOMContentLoaded", () => {
-            renderCategoryButtons();
-            renderProducts();
-            updateCartUI();
-            lucide.createIcons();
-        });
+        renderCategories();
+        applyFilters();
+        updateCartUI();
+        lucide.createIcons();
     </script>
 </body>
 </html>
