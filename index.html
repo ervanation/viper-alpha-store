@@ -661,9 +661,9 @@
             </span>
         </div>
 
-        <div class="w-full h-44 my-3 rounded-xl bg-slate-50 border border-slate-100 overflow-hidden flex items-center justify-center">
-            <img src="${p.image || ''}" alt="${p.name}" class="w-full h-full object-contain p-2" onerror="this.parentElement.style.display='none'">
-        </div>
+        <div class="w-full h-64 my-4 rounded-xl bg-slate-50 border border-slate-100 overflow-hidden flex items-center justify-center">
+    <img src="${p.image || ''}" alt="${p.name}" class="w-full h-full object-cover" onerror="this.parentElement.style.display='none'">
+</div>
 
         <p class="text-xs font-mono text-slate-400">${p.code}</p>
 
